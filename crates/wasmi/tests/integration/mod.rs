@@ -14,4 +14,5 @@ mod multi_memory;
 mod reextract_memory;
 mod resource_limiter;
 mod resumable_call;
+mod resume_table_grow;
 mod translate_if_local_reg;
